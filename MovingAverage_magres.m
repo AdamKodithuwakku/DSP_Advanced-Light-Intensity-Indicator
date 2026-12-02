@@ -15,4 +15,4 @@ title('Magnitude Response of 8-Point Moving Average FIR Filter');
 xlim([0 1]);
 ylim([0 1.1]);
 xticks([0 0.25 0.5 0.75 1]);
-xticklabels({'0 (DC)', '0.25\pi', '0.5\pi', '0.75\pi', '\pi (Nyquist)'});
+xticklabels({'0 (DC)', '0.25\pi', '0.5\pi', '0.75\pi', '\pi (Nyquist)'});z
